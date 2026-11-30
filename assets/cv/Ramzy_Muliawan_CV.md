@@ -96,7 +96,7 @@ Universitas Andalas · Padang · Sep 2019 – Jan 2020
 
 Monash University · Jakarta · 2023 – 2025
 
-- I was awarded Monash University Indonesia's Scholarship and the Indonesia-Australia Leadership Program.
+- I was awarded Monash University Indonesia's Scholarship.
 - My coursework: Foundations of Public Policy, Public Sector Reform, Digital Technology and Public Policy, Implementation and Service Delivery, Policy Analysis, Evaluation, Advanced Research Project.
 - My capstone research paper, "Antitrust with Indonesian Characteristics", examined the pathways of antitrust enforcement against Big Tech companies in Indonesia. I developed it into a chapter published by PSHK in 2026.
 
@@ -163,6 +163,7 @@ Justus-Liebig-Universität Gießen and University of Wisconsin Law School · Gie
 - [Internet Policy and Mobilization (Internet Policy Subtrack)](https://certificates.isoc.org/520d9cf9-508f-4c96-8a51-a160446942b7), Internet Society (Nov 2026)
 - Digital Rights in Asia-Pacific Fellowship, EngageMedia (Jun 2026)
 - [International Fellow](https://insig.in/fellows-2025/) ([Internet Archive version](https://web.archive.org/web/20250808200823/https://insig.in/fellows-2025/)), India School on Internet Governance (inSIG) 2025, Goa (2025)
+- Indonesia-Australia Leadership Program
 - Internet Rules: Unboxing Digital Laws in Southeast Asia (workshop), Association for Progressive Communications (APC) (Nov 2023)
 - Foundations of Intercultural Learning and Global Competence, AFS Intercultural Programs, New York City (2023)
 - Ujian Profesi Advokat, Indonesian Advocates Association (PERADI), Pekanbaru (2023)

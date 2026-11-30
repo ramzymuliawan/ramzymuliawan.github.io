@@ -470,9 +470,10 @@ html body .case-list .case-links a {
 @media (min-width: 576px) {
   html body #navbar .nav-link {
     white-space: nowrap;
-    font-size: 0.875rem;
-    padding-left: 0.35rem !important;
-    padding-right: 0.35rem !important;
+    font-size: 0.8125rem;
+    line-height: 1.2;
+    min-height: 24px;
+    padding: 0.2rem 0.3rem !important;
   }
 
   html body #search-toggle .nav-link {
@@ -505,5 +506,18 @@ html body .case-list .case-links a {
   html body #navbar .navbar-menu-list {
     flex-wrap: wrap !important;
     justify-content: flex-end;
+  }
+}
+
+/* Compact menu: tighter rows when the links wrap onto a second line. */
+@media (min-width: 576px) {
+  html body #navbar {
+    padding-top: 0.25rem;
+    padding-bottom: 0.25rem;
+  }
+
+  html body #navbar .navbar-menu-list {
+    row-gap: 0;
+    column-gap: 0;
   }
 }
