@@ -156,7 +156,8 @@ def build_markdown(cv, talks):
             name = f"[{name}]{{lang={c['lang']}}}"
         if c.get("archive"):
             name += f" ([Internet Archive version]({c['archive']}))"
-        out.append(f"- {name}, {c['issuer']}{when}")
+        issuer = f", {c['issuer']}" if c.get("issuer") else ""
+        out.append(f"- {name}{issuer}{when}")
     out.append("")
 
     out.extend(["## Awards", ""])

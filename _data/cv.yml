@@ -17,7 +17,7 @@ cv:
         start_date: 2023
         end_date: 2025
         highlights:
-          - I was awarded Monash University Indonesia's Scholarship and the Indonesia-Australia Leadership Program.
+          - I was awarded Monash University Indonesia's Scholarship.
           - "My coursework: Foundations of Public Policy, Public Sector Reform, Digital Technology and Public Policy, Implementation and Service Delivery, Policy Analysis, Evaluation, Advanced Research Project."
           - 'My capstone research paper, "Antitrust with Indonesian Characteristics", examined the pathways of antitrust enforcement against Big Tech companies in Indonesia. I developed it into a chapter published by PSHK in 2026.'
 
@@ -247,6 +247,8 @@ cv:
         date: 2025
         url: https://insig.in/fellows-2025/
         archive: https://web.archive.org/web/20250808200823/https://insig.in/fellows-2025/
+
+      - name: Indonesia-Australia Leadership Program
 
       - name: "Internet Rules: Unboxing Digital Laws in Southeast Asia (workshop)"
         issuer: Association for Progressive Communications (APC)

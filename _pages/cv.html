@@ -162,8 +162,8 @@ nav_order: 5
       <li>
         {% if c.url %}<a href="{{ c.url }}" lang="{{ c.lang | default: 'en' }}">{{ c.name }}</a>{% else %}<span lang="{{ c.lang | default: 'en' }}"
           >{{ c.name }}</span
-        >{% endif %}{% if c.archive %} <a class="archive-link" href="{{ c.archive }}">(Internet Archive version)</a>{% endif %}, {{ c.issuer }}{% if
-        c.date %} ({{ c.date }}){% endif %}
+        >{% endif %}{% if c.archive %} <a class="archive-link" href="{{ c.archive }}">(Internet Archive version)</a>{% endif %}{% if c.issuer %}, {{
+        c.issuer }}{% endif %}{% if c.date %} ({{ c.date }}){% endif %}
       </li>
       {% endfor %}
     </ul>
