@@ -129,7 +129,8 @@ def build_markdown(cv, talks):
             title = f"[{title}]{{lang={p['lang']}}}"  # pandoc span: marks the language in Word and PDF
         if p.get("archive"):
             title += f" ([Internet Archive version]({p['archive']}))"
-        out.append(f"- {', '.join(p['authors'])} ({year}). {title}. {p['publisher']}.")
+        publisher = re.sub(r'<cite lang="([a-z-]+)">(.+?)</cite>', r"[\2]{lang=\1}", p["publisher"])
+        out.append(f"- {', '.join(p['authors'])} ({year}). {title}. {publisher}.")
     out.append("")
 
     out.extend(["## Talks", ""])
