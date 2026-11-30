@@ -364,11 +364,14 @@ talks:
 
   - date: "10 October 2026"
     category: digital-rights
-    outlet: Indonesia School on Internet Governance (IDSIG) 2026
+    outlet: Indonesia School on Internet Governance (IDSIG) 2026 (online)
     title: Infrastruktur publik digital dan hak asasi manusia di ruang maya
     url: https://docs.google.com/presentation/d/11xS2fUyRHD-MLd9GRTstrqUMmz4a1pv9oQrN3eqoeW8/edit
-    note: My session for SAFEnet on digital public infrastructure and human rights online. The title links to the slides.
+    note: I taught the elective class on digital public infrastructure for the 2026 fellows, with Clara Listya Dewi (BASAIbu Wiki). I was also on the IDSIG 2026 advisory board. The title links to the slides.
     lang: id
+    links:
+      - label: IDSIG on ICANNWiki
+        url: https://icannwiki.org/IDSIG
     cover: /assets/img/talks/2026-10-10_IDSIG-2026_cover.jpg
 
   - date: "6 October 2026"
@@ -377,6 +380,9 @@ talks:
     title: "Closing the Last-Mile Gap: A Civil Society Approach to Internet Quality Measurement in Rural Indonesia"
     url: https://www.youtube.com/watch?v=WGy1HVO8XZM
     note: Panel with Sohini Rajiyung (Internet Society) and Maria Xynou (OONI), moderated by Unggul Sagena (SAFEnet). Recording (30 min).
+    links:
+      - label: Transcript from the live captions (PDF)
+        url: https://docs.google.com/document/d/1F0QzJdrIHMuJZFPBupNh2Em1RmnXsCRc/export?format=pdf
     embed: https://www.youtube-nocookie.com/embed/WGy1HVO8XZM
 
   - date: "24 August 2026"

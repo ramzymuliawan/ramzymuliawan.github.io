@@ -146,10 +146,17 @@ cv:
 
       - company: Indonesia School on Internet Governance (IDSIG)
         category: digital-rights
+        position: Advisory Board Member, 2026 edition
+        location: Online
+        start_date: 2026
+        end_date: 2026
+
+      - company: Indonesia School on Internet Governance (IDSIG)
+        category: digital-rights
         position: Volunteer Organizer, 2025 edition (representing SAFEnet)
         location: Online
-        start_date: 2025-03
-        end_date: 2025-03
+        start_date: 2025
+        end_date: 2025
 
       - company: The House of Representatives, Republic of Indonesia (DPR RI)
         category: other

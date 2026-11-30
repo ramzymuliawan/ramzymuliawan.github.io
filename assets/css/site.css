@@ -508,12 +508,17 @@ html body .case-list .case-links a {
     flex-wrap: nowrap;
   }
 
+  /* Seven pages do not fit on one line at standard width: the links wrap onto a
+     second line beside the site name, right-aligned, and stay on one line when wide. */
   html body #navbar .navbar-collapse {
+    flex: 1 1 auto;
     flex-basis: auto;
+    min-width: 0;
     justify-content: flex-end;
   }
 
   html body #navbar .navbar-menu-list {
-    flex-wrap: nowrap !important;
+    flex-wrap: wrap !important;
+    justify-content: flex-end;
   }
 }
