@@ -237,18 +237,21 @@ cv:
         issuer: Internet Society
         date: Nov 2026
         url: https://certificates.isoc.org/520d9cf9-508f-4c96-8a51-a160446942b7
+        description: "Certificate from Learning @ Internet Society, the Internet Society's online training program, for completing its Internet policy subtrack."
 
       - name: Digital Rights in Asia-Pacific Fellowship
         issuer: EngageMedia
         date: Jun 2026
+        description: "Fellowship to attend the Digital Rights Asia-Pacific Assembly (DRAPAC26) in Manila, 8–10 June 2026, where I ran SAFEnet's co-learning workshop on the accessibility of public service websites."
 
       - name: International Fellow
         issuer: India School on Internet Governance (inSIG) 2025, Goa
         date: 2025
         url: https://insig.in/fellows-2025/
         archive: https://web.archive.org/web/20250808200823/https://insig.in/fellows-2025/
+        description: "International fellowship for the tenth India School on Internet Governance, held at BITS Pilani, K K Birla Goa Campus, 18–21 September 2025."
 
-      - name: Indonesia-Australia Leadership Program
+      - name: Australia Leadership Program
         issuer: Monash University Indonesia
         date: Apr 2024
         url: https://www.monash.edu/indonesia/news/australia-leadership-program-monash-university-indonesias-first-intercampus-student-mobility
@@ -257,20 +260,24 @@ cv:
       - name: "Internet Rules: Unboxing Digital Laws in Southeast Asia (workshop)"
         issuer: Association for Progressive Communications (APC)
         date: Nov 2023
+        description: "Four-day online workshop by APC and the CYRILLA Collaborative, 30 October to 2 November 2023, on analyzing the laws and case law that govern online spaces in Southeast Asia."
 
       - name: Foundations of Intercultural Learning and Global Competence
         issuer: AFS Intercultural Programs, New York City
         date: 2023
+        description: "Six-week online course for AFS volunteers and staff on intercultural learning and global competence."
 
       - name: Ujian Profesi Advokat
         lang: id
         issuer: Indonesian Advocates Association (PERADI), Pekanbaru
         date: 2023
+        description: "The advocates' professional examination, one of the requirements for admission as an advocate under Law No. 18/2003 on Advocates."
 
       - name: Pendidikan Khusus Profesi Advokat
         lang: id
         issuer: Indonesian Advocates Association (PERADI), Pekanbaru
         date: 2023
+        description: "The professional education course for prospective advocates, required under Law No. 18/2003 on Advocates."
 
     Awards:
       - title: 2nd Novice Best Speaker
