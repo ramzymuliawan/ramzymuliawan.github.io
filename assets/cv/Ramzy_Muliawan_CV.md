@@ -158,7 +158,7 @@ Justus-Liebig-Universität Gießen and University of Wisconsin Law School · Gie
 
 - TEDxBatangArau: [Debat Kusir Manusia Kuda](https://www.ted.com/talks/muhammad_ramzy_muliawan_debat_kusir_manusia_kuda) (3 Aug 2019)
 
-## Licenses, fellowships, and certifications
+## Credentials
 
 - [Internet Policy and Mobilization (Internet Policy Subtrack)](https://certificates.isoc.org/520d9cf9-508f-4c96-8a51-a160446942b7), Internet Society (Nov 2026)
 - Digital Rights in Asia-Pacific Fellowship, EngageMedia (Jun 2026)
