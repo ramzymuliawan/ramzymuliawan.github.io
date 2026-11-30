@@ -148,7 +148,7 @@ def build_markdown(cv, talks):
             out.append(f"- {t['outlet']}: {link}{when}")
         out.append("")
 
-    out.extend(["## Licenses, fellowships, and certifications", ""])
+    out.extend(["## Credentials", ""])
     for c in s["Certificates"]:
         when = f" ({c['date']})" if c.get("date") else ""
         name = f"[{c['name']}]({c['url']})" if c.get("url") else c["name"]
