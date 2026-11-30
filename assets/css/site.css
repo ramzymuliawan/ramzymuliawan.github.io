@@ -536,3 +536,9 @@ html body .case-list .case-links a {
     column-gap: 0;
   }
 }
+
+/* Search dialog (ninja-keys): darker grey text so group headings and key hints reach 4.5:1 (1.4.3). */
+html body ninja-keys {
+  --ninja-group-text-color: #5c6068;
+  --ninja-secondary-text-color: #5c6068;
+}

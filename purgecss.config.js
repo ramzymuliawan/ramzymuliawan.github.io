@@ -5,6 +5,7 @@ module.exports = {
   skippedContentGlobs: ["_site/assets/**/*.html"],
   safelist: [
     "site-wide",
+    "ninja-keys",
     "width-toggle",
     "width-toggle-item",
     "width-toggle-label",
