@@ -160,12 +160,17 @@ Justus-Liebig-Universität Gießen and University of Wisconsin Law School · Gie
 
 ## Credentials
 
+- Core Skills for Individual Contributors, Wikimedia Foundation (Nov 2026)
+- Pelatihan dan Sertifikasi Pejabat/Pegawai PDP (Klaster: Melaksanakan Kepatuhan PDP), Asosiasi Praktisi Pelindungan Data Indonesia (APPDI) (Nov 2026)
 - [Internet Policy and Mobilization (Internet Policy Subtrack)](https://certificates.isoc.org/520d9cf9-508f-4c96-8a51-a160446942b7), Internet Society (Nov 2026)
-- Digital Rights in Asia-Pacific Fellowship, EngageMedia (Jun 2026)
-- [International Fellow](https://insig.in/fellows-2025/) ([Internet Archive version](https://web.archive.org/web/20250808200823/https://insig.in/fellows-2025/)), India School on Internet Governance (inSIG) 2025, Goa (2025)
+- [Digital Rights in Asia-Pacific Fellowship](https://engagemedia.org/2026/drapac26-where-the-asia-pacific-digital-rights-movement-meets/) ([Internet Archive version](https://web.archive.org/web/20261124194523/https://engagemedia.org/2026/drapac26-where-the-asia-pacific-digital-rights-movement-meets/)), EngageMedia (Jun 2026)
+- [International Fellow](https://insig.in/fellows-2025/) ([Internet Archive version](https://web.archive.org/web/20250808200823/https://insig.in/fellows-2025/)), India School on Internet Governance (inSIG) 2025, Goa (Sep 2025)
+- Preventing Harassment and Discrimination in the Workplace: Individual Contributors, Wikimedia Foundation (Aug 2025)
+- [Pelatihan Pelindungan dan Pembelaan Hak Digital Bagi Advokat](https://web.archive.org/web/20250909064152/https://safenet.or.id/id/2024/08/pelatihan-pelindungan-dan-pembelaan-hak-digital/), SAFEnet (May 2025)
+- [Pelatihan Peningkatan Pemahaman dan Sensibilitas terhadap Disabilitas Sensorik](https://web.archive.org/web/20250720120728/https://safenet.or.id/id/2025/03/tingkatkan-kapasitas-asah-sensitivitas-terhadap-disabilitas-sensorik/), SAFEnet (Feb 2025)
 - [Australia Leadership Program](https://www.monash.edu/indonesia/news/australia-leadership-program-monash-university-indonesias-first-intercampus-student-mobility), Monash University Indonesia (Apr 2024)
 - Internet Rules: Unboxing Digital Laws in Southeast Asia (workshop), Association for Progressive Communications (APC) (Nov 2023)
-- Foundations of Intercultural Learning and Global Competence, AFS Intercultural Programs, New York City (2023)
+- [Foundations of Intercultural Learning and Global Competence](https://afs.org/volunteer-staff-training/foundationscourse/) ([Internet Archive version](https://web.archive.org/web/20240714082634/https://afs.org/volunteer-staff-training/foundationscourse/)), AFS Intercultural Programs, New York City (Oct 2023)
 - Ujian Profesi Advokat, Indonesian Advocates Association (PERADI), Pekanbaru (2023)
 - Pendidikan Khusus Profesi Advokat, Indonesian Advocates Association (PERADI), Pekanbaru (2023)
 
