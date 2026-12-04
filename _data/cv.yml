@@ -233,6 +233,17 @@ cv:
         releaseDate: 2021-02
 
     Certificates:
+      - name: Core Skills for Individual Contributors
+        issuer: Wikimedia Foundation
+        date: Nov 2026
+        description: "Wikimedia Foundation staff course for individual contributors, covering skills such as constructive feedback and trust building."
+
+      - name: "Pelatihan dan Sertifikasi Pejabat/Pegawai PDP (Klaster: Melaksanakan Kepatuhan PDP)"
+        lang: id
+        issuer: Asosiasi Praktisi Pelindungan Data Indonesia (APPDI)
+        date: Nov 2026
+        description: "Training and certification for personal data protection officers and staff, in the cluster on carrying out compliance with Indonesia's Personal Data Protection Law."
+
       - name: Internet Policy and Mobilization (Internet Policy Subtrack)
         issuer: Internet Society
         date: Nov 2026
@@ -242,14 +253,35 @@ cv:
       - name: Digital Rights in Asia-Pacific Fellowship
         issuer: EngageMedia
         date: Jun 2026
+        url: https://engagemedia.org/2026/drapac26-where-the-asia-pacific-digital-rights-movement-meets/
+        archive: https://web.archive.org/web/20261124194523/https://engagemedia.org/2026/drapac26-where-the-asia-pacific-digital-rights-movement-meets/
         description: "Fellowship to attend the Digital Rights Asia-Pacific Assembly (DRAPAC26) in Manila, 8–10 June 2026, where I ran SAFEnet's co-learning workshop on the accessibility of public service websites."
 
       - name: International Fellow
         issuer: India School on Internet Governance (inSIG) 2025, Goa
-        date: 2025
+        date: Sep 2025
         url: https://insig.in/fellows-2025/
         archive: https://web.archive.org/web/20250808200823/https://insig.in/fellows-2025/
         description: "International fellowship for the tenth India School on Internet Governance, held at BITS Pilani, K K Birla Goa Campus, 18–21 September 2025."
+
+      - name: "Preventing Harassment and Discrimination in the Workplace: Individual Contributors"
+        issuer: Wikimedia Foundation
+        date: Aug 2025
+        description: "Wikimedia Foundation staff course on preventing harassment and discrimination at work."
+
+      - name: Pelatihan Pelindungan dan Pembelaan Hak Digital Bagi Advokat
+        lang: id
+        issuer: SAFEnet
+        date: May 2025
+        url: https://web.archive.org/web/20250909064152/https://safenet.or.id/id/2024/08/pelatihan-pelindungan-dan-pembelaan-hak-digital/
+        description: "Series of three in-person trainings for public-interest and pro bono lawyers, starting in September 2024, on freedom of expression online, personal data protection, and digital attacks. SAFEnet ran it with support from the Government of the Netherlands."
+
+      - name: Pelatihan Peningkatan Pemahaman dan Sensibilitas terhadap Disabilitas Sensorik
+        lang: id
+        issuer: SAFEnet
+        date: Feb 2025
+        url: https://web.archive.org/web/20250720120728/https://safenet.or.id/id/2025/03/tingkatkan-kapasitas-asah-sensitivitas-terhadap-disabilitas-sensorik/
+        description: "Two-day training in Jakarta for 14 SAFEnet members on interacting with blind and Deaf people, accessible media, and reasonable accommodation, facilitated by SAPDA."
 
       - name: Australia Leadership Program
         issuer: Monash University Indonesia
@@ -264,7 +296,9 @@ cv:
 
       - name: Foundations of Intercultural Learning and Global Competence
         issuer: AFS Intercultural Programs, New York City
-        date: 2023
+        date: Oct 2023
+        url: https://afs.org/volunteer-staff-training/foundationscourse/
+        archive: https://web.archive.org/web/20240714082634/https://afs.org/volunteer-staff-training/foundationscourse/
         description: "Six-week online course for AFS volunteers and staff on intercultural learning and global competence."
 
       - name: Ujian Profesi Advokat
