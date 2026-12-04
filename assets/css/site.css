@@ -527,3 +527,18 @@ html body ninja-keys {
   --ninja-group-text-color: #5c6068;
   --ninja-secondary-text-color: #5c6068;
 }
+
+/* Short screens (e.g. 400% zoom, landscape phones): let the menu bar and footer scroll with the page
+   so they do not cover a large share of the content (1.4.10, 2.4.11). */
+@media (max-height: 480px) {
+  #navbar.fixed-top {
+    position: absolute;
+  }
+  footer.fixed-bottom {
+    position: static;
+  }
+  html {
+    scroll-padding-top: 1rem;
+    scroll-padding-bottom: 1rem;
+  }
+}
