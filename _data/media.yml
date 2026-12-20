@@ -158,6 +158,14 @@ coverage:
     lang: id
 
 writing:
+  - date: "18 June 2025"
+    category: wikimedia
+    outlet: Diff (Wikimedia Foundation)
+    title: "How a Knowledge Equity Fund Grantee and a Wikimedia Affiliate Collaborate on Human Rights: The Partnership Between KontraS and Wikimedia Indonesia"
+    url: https://diff.wikimedia.org/2025/06/18/how-a-knowledge-equity-fund-grantee-and-a-wikimedia-affiliate-collaborate-on-human-rights-the-partnership-between-kontras-and-wikimedia-indonesia/
+    archive: https://web.archive.org/web/20250618135247/https://diff.wikimedia.org/2025/06/18/how-a-knowledge-equity-fund-grantee-and-a-wikimedia-affiliate-collaborate-on-human-rights-the-partnership-between-kontras-and-wikimedia-indonesia/
+    note: Co-written with Sakti Pramudya.
+
   - date: "1 March 2025"
     category: wikimedia
     outlet: Global Voices
@@ -349,6 +357,27 @@ writing:
     lang: id
 
 talks:
+  - date: "6 December 2026"
+    category: wikimedia
+    outlet: Japan Wikimedia Conference 2026, Keio University (Tokyo)
+    title: "Universal Code of Conduct for the Wikimedia Movement in Japan: Practical Guidelines for Localization and Contextualization"
+    url: https://meta.wikimedia.org/wiki/Wikimedians_of_Japan_User_Group/events/Japan_Wikimedia_Conference_2026/Program
+    note: My pre-recorded session, with Q&A online, on using the UCoC Policy Toolkit to review local policies, with off-wiki harassment, event safety, and friendly space policies as cases. Recording (17 min).
+    links:
+      - label: Slides (PDF, Wikimedia Commons)
+        url: https://commons.wikimedia.org/wiki/File:2026-11-29_Japan_WikiCon_-_UCoC_for_the_Wikimedia_Movement_in_Japan.pdf
+      - label: Recording on Wikimedia Commons
+        url: https://commons.wikimedia.org/wiki/File:2026-11-29_Japan_WikiCon_-_UCoC_for_the_Wikimedia_Movement_in_Japan.webm
+    embed: https://commons.wikimedia.org/wiki/File:2026-11-29_Japan_WikiCon_-_UCoC_for_the_Wikimedia_Movement_in_Japan.webm?embedplayer=yes
+
+  - date: "7 November 2026"
+    category: wikimedia
+    outlet: WikiIndaba Conference 2026, African UwERs Virtual Pre-conference (online)
+    title: UCoC and African admins safety
+    url: https://meta.wikimedia.org/wiki/Event:WikiIndaba_conference_2026/African_UwERs_Virtual_Pre-conference
+    archive: https://web.archive.org/web/20261105164307/https://meta.wikimedia.org/wiki/Event:WikiIndaba_conference_2026/African_UwERs_Virtual_Pre-conference
+    note: My session on the Universal Code of Conduct and the safety of administrators in African Wikimedia communities.
+
   - date: "15 October 2026"
     category: wikimedia
     outlet: EduWiki x VSN Workshop (online)
@@ -360,7 +389,23 @@ talks:
       - label: Report on Diff
         url: https://diff.wikimedia.org/2026/11/11/when-does-difficult-behaviour-become-a-ucoc-concern/
         archive: https://web.archive.org/web/20261111083554/https://diff.wikimedia.org/2026/11/11/when-does-difficult-behaviour-become-a-ucoc-concern/
+      - label: Slides (PDF, Wikimedia Commons)
+        url: https://commons.wikimedia.org/wiki/File:EduWiki_x_VSN_Workshop_on_UCoC,_October_2026.pdf
+      - label: Recording on Wikimedia Commons (English)
+        url: https://commons.wikimedia.org/wiki/File:EduWiki_Workshop_%22Creating_Safer_and_More_Inclusive_Wikimedia_Spaces_Understanding_and_Applying_the_Universal_Code_of_Conduct%22_(English).webm
+      - label: Recording on Wikimedia Commons (French)
+        url: https://commons.wikimedia.org/wiki/File:EduWiki_Workshop_%22Creating_Safer_and_More_Inclusive_Wikimedia_Spaces_Understanding_and_Applying_the_Universal_Code_of_Conduct%22_(French).webm
+      - label: Recording on Wikimedia Commons (Spanish)
+        url: https://commons.wikimedia.org/wiki/File:EduWiki_Workshop_%22Creating_Safer_and_More_Inclusive_Wikimedia_Spaces_Understanding_and_Applying_the_Universal_Code_of_Conduct%22_(Spanish).webm
     embed: https://www.youtube-nocookie.com/embed/jNHsN6RKBmg
+
+  - date: "11 October 2026"
+    category: wikimedia
+    outlet: ESEAP Wikimedia Admins Circle, 2nd edition (online)
+    title: UCoC Refresh
+    url: https://meta.wikimedia.org/wiki/Event:ESEAP_Admins_Circle_2_(11_October_2026)
+    archive: https://web.archive.org/web/20261010062242/https://meta.wikimedia.org/wiki/Event:ESEAP_Admins_Circle_2_(11_October_2026)
+    note: A refresher on the Universal Code of Conduct for administrators from East, Southeast Asia, and Pacific communities.
 
   - date: "10 October 2026"
     category: digital-rights
@@ -372,6 +417,8 @@ talks:
     links:
       - label: IDSIG on ICANNWiki
         url: https://icannwiki.org/IDSIG
+      - label: A fellow's reflection on the class (blog, in Indonesian)
+        url: https://dipewein.wordpress.com/2026/10/31/hak-digital-yang-kerap-tidak-dibicarakan-ketika-membicarakan-literasi-digital/
     cover: /assets/img/talks/2026-10-10_IDSIG-2026_cover.jpg
 
   - date: "6 October 2026"
@@ -383,6 +430,10 @@ talks:
     links:
       - label: Transcript from the live captions (PDF)
         url: https://docs.google.com/document/d/1F0QzJdrIHMuJZFPBupNh2Em1RmnXsCRc/export?format=pdf
+      - label: Session audio and caption files (Internet Archive)
+        url: https://archive.org/details/aprigf2026
+      - label: Recap by ISOC Live
+        url: https://isoc.live/21873/
     embed: https://www.youtube-nocookie.com/embed/WGy1HVO8XZM
 
   - date: "24 August 2026"
@@ -462,6 +513,22 @@ talks:
       - label: Report on JurnalPost
         url: https://jurnalpost.com/digital-freedom-project-sfl-indonesia-refleksi-kebebasan-digital-di-indonesia/91800/
     embed: https://www.youtube-nocookie.com/embed/in5k8IFsCBA?start=519
+
+  - date: "8 February 2026"
+    category: wikimedia
+    outlet: WikiCendekia 2026 (online)
+    title: Digital Security for Admins of Wikimedia Projects in Indonesia
+    url: https://diff.wikimedia.org/2026/03/03/when-indonesias-wikimedia-administrators-finally-met-a-note-from-wikicendekia-2026/
+    archive: https://web.archive.org/web/20260303125232/https://diff.wikimedia.org/2026/03/03/when-indonesias-wikimedia-administrators-finally-met-a-note-from-wikicendekia-2026/
+    note: Training for Indonesian Wikimedia administrators. The title links to a report on Diff.
+
+  - date: "28 January 2026"
+    category: wikimedia
+    outlet: WikiCendekia 2026 (online)
+    title: Safety for Admins
+    url: https://diff.wikimedia.org/2026/03/03/when-indonesias-wikimedia-administrators-finally-met-a-note-from-wikicendekia-2026/
+    archive: https://web.archive.org/web/20260303125232/https://diff.wikimedia.org/2026/03/03/when-indonesias-wikimedia-administrators-finally-met-a-note-from-wikicendekia-2026/
+    note: With CMaslak (Wikimedia Foundation). The title links to a report on Diff.
 
   - date: "28 October 2025"
     category: digital-rights
@@ -550,6 +617,10 @@ talks:
     title: "When you can't see your city (online): Why you don't want a country without Freedom of Panorama"
     url: https://commons.wikimedia.org/wiki/File:When_you_can%E2%80%99t_see_your_city_(online)_-_why_you_don%E2%80%99t_want_a_country_without_Freedom_of_Panorama.webm
     note: My lightning talk (5 min).
+    links:
+      - label: Preview on Diff
+        url: https://diff.wikimedia.org/2022/06/02/meet-the-wikimedians-promoting-free-knowledge-and-human-rights-at-rightscon-22-this-june/
+        archive: https://web.archive.org/web/20220602143543/https://diff.wikimedia.org/2022/06/02/meet-the-wikimedians-promoting-free-knowledge-and-human-rights-at-rightscon-22-this-june/
     embed: https://commons.wikimedia.org/wiki/File:When_you_can%E2%80%99t_see_your_city_(online)_-_why_you_don%E2%80%99t_want_a_country_without_Freedom_of_Panorama.webm?embedplayer=yes
 
   - date: "5 June 2022"

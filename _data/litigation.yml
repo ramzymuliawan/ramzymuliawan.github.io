@@ -10,19 +10,21 @@
 #   lang      optional, for an Indonesian-language title
 
 strategic:
-  - date: "August 2026"
+  - date: "August – October 2026"
     forum: Supreme Court of Indonesia
     case: 40 P/HUM/2026
     title: Judicial review of Government Regulation No. 71/2019 on the Operation of Electronic Systems and Transactions
-    role: I am one of the counsel in the Advocacy Team for the Democratization of Indonesia's Digital Space (TAKDIR), acting for the Alliance of Independent Journalists (AJI), SAFEnet, Magdalene.co, and Project Multatuli.
-    about: The petition challenges Article 95, which mandates the government to cut access to electronic content, and Article 96(a) and (b), which allow it for content that "violates the law" or "disturbs the public and public order". It argues that these provisions conflict with the Electronic Information and Transactions Law, the Press Law, the Human Rights Law, and Indonesia's ratification of the ICCPR.
-    status_label: Status
-    outcome: Registered at the Supreme Court on 20 August 2026; awaiting decision.
+    role: I was one of the counsel in the Advocacy Team for the Democratization of Indonesia's Digital Space (TAKDIR), acting for the Alliance of Independent Journalists (AJI), SAFEnet, Magdalene.co, and Project Multatuli.
+    about: The petition challenged Article 95, which mandates the government to cut access to electronic content, and Article 96(a) and (b), which allow it for content that "violates the law" or "disturbs the public and public order". It argued that these provisions conflict with the Electronic Information and Transactions Law, the Press Law, the Human Rights Law, and Indonesia's ratification of the ICCPR.
+    status_label: Outcome
+    outcome: Registered on 20 August 2026. The Supreme Court rejected the petition on 27 October 2026.
     links:
       - label: Petition (PDF, in Indonesian)
         url: /assets/pdf/2026-11-22_TAKDIR_2026_Permohonan-Uji-Materiil-PP-71-2019.pdf
       - label: LBH Pers on the registration
         url: https://lbhpers.org/uji-materi-pp-71-2019-oleh-tim-advokasi-untuk-demokratisasi-ruang-digital-indonesia-takdir-telah-teregistrasi-di-mahkamah-agung/
+      - label: Case record (Supreme Court registry, in Indonesian)
+        url: https://kepaniteraan.mahkamahagung.go.id/perkara/case/9e9bda68-9d42-1d42-90a5-30343238
 
   - date: "July 2025 – January 2026"
     forum: Constitutional Court of Indonesia
@@ -39,6 +41,9 @@ strategic:
         url: https://www.mkri.id/public/filepermohonan/Perbaikan%20Permohonan_4371_8614_2025.08.25%20-%20Final%20Perbaikan%20Permohonan%20Perkara%20135%20PUU%20XXIII%202025_redacted.pdf
       - label: Decision (PDF, in Indonesian)
         url: https://www.mkri.id/public/content/persidangan/putusan/putusan_mkri_13643_1768797421.pdf
+      - label: AJI press release on the filing (in Indonesian)
+        url: https://aji.or.id/informasi/pasal-pengungkapan-data-pribadi-ancam-hak-atas-informasi-sikap-ajukan-uji-materi
+        archive: https://web.archive.org/web/20250801121434/https://aji.or.id/informasi/pasal-pengungkapan-data-pribadi-ancam-hak-atas-informasi-sikap-ajukan-uji-materi
 
 support:
   - date: "July 2026"
@@ -59,6 +64,7 @@ support:
 
   - date: "April 2026"
     forum: Rote Ndao District Court
+    case: 31/Pid.Sus/2025/PN Rno
     title: Amicus curiae for Erasmus Frans Mandato
     role: I worked on SAFEnet's amicus curiae brief, submitted to the court in April 2026.
     about: A Rote Island resident was charged under Article 28(3) with Article 45A(3) of the Electronic Information and Transactions Law after a Facebook post criticizing the closure of public roads to Oemau Beach near a luxury hotel, whose operator reported him to the police. The brief argued that there was no causal link between his post and the alleged unrest, that "false news" must be read narrowly so that opinion and criticism are not caught, and that the case was a SLAPP brought by a company against a citizen.
