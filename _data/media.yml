@@ -362,6 +362,7 @@ talks:
     outlet: Japan Wikimedia Conference 2026, Keio University (Tokyo)
     title: "Universal Code of Conduct for the Wikimedia Movement in Japan: Practical Guidelines for Localization and Contextualization"
     url: https://meta.wikimedia.org/wiki/Wikimedians_of_Japan_User_Group/events/Japan_Wikimedia_Conference_2026/Program
+    archive: https://web.archive.org/web/20261123153012/https://meta.wikimedia.org/wiki/Wikimedians_of_Japan_User_Group/events/Japan_Wikimedia_Conference_2026/Program
     note: My pre-recorded session, with Q&A online, on using the UCoC Policy Toolkit to review local policies, with off-wiki harassment, event safety, and friendly space policies as cases. Recording (17 min).
     links:
       - label: Slides (PDF, Wikimedia Commons)
@@ -419,6 +420,7 @@ talks:
         url: https://icannwiki.org/IDSIG
       - label: A fellow's reflection on the class (blog, in Indonesian)
         url: https://dipewein.wordpress.com/2026/10/31/hak-digital-yang-kerap-tidak-dibicarakan-ketika-membicarakan-literasi-digital/
+        archive: https://web.archive.org/web/20261220015439/https://dipewein.wordpress.com/2026/10/31/hak-digital-yang-kerap-tidak-dibicarakan-ketika-membicarakan-literasi-digital/
     cover: /assets/img/talks/2026-10-10_IDSIG-2026_cover.jpg
 
   - date: "6 October 2026"
@@ -434,6 +436,7 @@ talks:
         url: https://archive.org/details/aprigf2026
       - label: Recap by ISOC Live
         url: https://isoc.live/21873/
+        archive: https://web.archive.org/web/20261220015529/https://isoc.live/21873/
     embed: https://www.youtube-nocookie.com/embed/WGy1HVO8XZM
 
   - date: "24 August 2026"
